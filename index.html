@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vedant Bhardwaj — Developer Portfolio</title>
+<style>
+  :root { --bg:#0f172a; --card:#1e293b; --accent:#38bdf8; --text:#e2e8f0; --muted:#94a3b8; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  header { text-align:center; padding:3rem 1rem 2rem; }
+  header h1 { font-size:2.4rem; }
+  header p { color:var(--muted); }
+  .badges { margin-top:1rem; display:flex; flex-wrap:wrap; gap:.5rem; justify-content:center; }
+  .badge { background:var(--accent); color:#082f49; font-weight:600; padding:.3rem .8rem; border-radius:999px; font-size:.85rem; }
+  main { max-width:900px; margin:0 auto; padding:0 1rem 3rem; }
+  section { background:var(--card); border-radius:12px; padding:1.5rem; margin-bottom:1.2rem; }
+  h2 { color:var(--accent); margin-bottom:.7rem; }
+  table { width:100%; border-collapse:collapse; }
+  th, td { text-align:left; padding:.45rem .5rem; border-bottom:1px solid #334155; }
+  a { color:var(--accent); }
+  .projects { display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+  .project { background:#0f172a; border:1px solid #334155; border-radius:10px; padding:1rem; }
+  footer { text-align:center; color:var(--muted); padding:1.5rem; font-size:.9rem; }
+  @media (max-width:600px){ .projects{grid-template-columns:1fr;} header h1{font-size:1.8rem;} }
+</style>
+</head>
+<body>
+<header>
+  <h1>Vedant Bhardwaj</h1>
+  <p>B.Tech Computer Science &amp; Engineering (AI &amp; ML) — K.R. Mangalam University, Gurugram<br>Batch 2026–30 &middot; Section E &middot; Specialisation: AI &amp; ML</p>
+  <div class="badges">
+    <span class="badge">Python</span><span class="badge">Linux</span><span class="badge">Git &amp; GitHub</span>
+    <span class="badge">Shell Scripting</span><span class="badge">REST APIs</span><span class="badge">HTML / CSS</span>
+  </div>
+</header>
+<main>
+  <section>
+    <h2>About Me</h2>
+    <p>First-year B.Tech CSE (AI &amp; ML) student at K.R. Mangalam University, Gurugram.
+    I am building my developer portfolio through the CSE103 course — Computer
+    Fundamentals &amp; Career Pathways. I work in Python, Linux shell scripting,
+    Git/GitHub and REST APIs, and my chosen specialisation track is AI &amp; ML.</p>
+  </section>
+  <section>
+    <h2>Skills</h2>
+    <table>
+      <tr><th>Skill</th><th>Level</th><th>Evidence</th></tr>
+      <tr><td>Python</td><td>Intermediate</td><td>HackerRank / LeetCode local runs, CSE101-2 labs</td></tr>
+      <tr><td>Linux &amp; Shell Scripting</td><td>Intermediate</td><td>CSE103 LAB 2 — backup, organiser, sysreport scripts; this portfolio's sysinfo.sh and backup.sh</td></tr>
+      <tr><td>Git &amp; GitHub</td><td>Intermediate</td><td>CSE103 Lab 3 — commits, push/pull, merge conflict; DeveloperPortfolio repo</td></tr>
+      <tr><td>REST APIs</td><td>Developing</td><td>JSONPlaceholder via curl/jq, GitHub API</td></tr>
+      <tr><td>HTML / CSS</td><td>Developing</td><td>Capstone HomeNest real-estate site, this portfolio</td></tr>
+      <tr><td>Markdown</td><td>Intermediate</td><td>README and Markdown guide, CSE103 Lab 3</td></tr>
+    </table>
+  </section>
+  <section>
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>DeveloperPortfolio</h3>
+        <p>CSE103 capstone — a Beginner Developer Ecosystem Portfolio: Linux system
+        documentation, shell automation scripts, GitHub and JSONPlaceholder API
+        work, a technical resume and a semester-wise learning roadmap, all in
+        one public repository with this GitHub Pages site.</p>
+        <a href="https://github.com/VedantBhardwaj129/DeveloperPortfolio">github.com/VedantBhardwaj129/DeveloperPortfolio</a>
+      </div>
+      <div class="project">
+        <h3>HomeNest — Real Estate Listing Platform</h3>
+        <p>Web Development capstone — responsive real-estate listing site built
+        with HTML5 and CSS3 (Flexbox/Grid), six property listings and three
+        agent profiles.</p>
+        <a href="https://github.com/VedantBhardwaj129/capstone-VedantBhardwaj-lab5">github.com/VedantBhardwaj129/capstone-VedantBhardwaj-lab5</a>
+      </div>
+      <div class="project">
+        <h3>cse103-lab-LAB3</h3>
+        <p>GitHub Collaboration &amp; API Interaction — local Git repo, merge-conflict
+        resolution, Markdown docs and JSONPlaceholder API work with curl and jq.</p>
+        <a href="https://github.com/VedantBhardwaj129/cse103-lab-LAB3">github.com/VedantBhardwaj129/cse103-lab-LAB3</a>
+      </div>
+      <div class="project">
+        <h3>cse101-lab-LAB4 — NumPy Array Analyzer</h3>
+        <p>Python lab — NumPy array analysis (max/min/mean, odd-index elements,
+        vectorised +5) with verified sample inputs and outputs.</p>
+        <a href="https://github.com/VedantBhardwaj129/cse101-lab-LAB4">github.com/VedantBhardwaj129/cse101-lab-LAB4</a>
+      </div>
+    </div>
+  </section>
+  <section>
+    <h2>Learning Roadmap</h2>
+    <p>Sem 1 Foundations (this capstone as milestone) &middot; Sem 2 Data Structures, Databases &amp; Web basics &middot; Sem 3 Databases &amp; Networks &middot; Sem 4 Flask/Django &amp; REST APIs &middot; Sem 5 AI &amp; ML — NumPy / Pandas / Scikit-learn / Kaggle &middot; Sem 6 Industry Ready — capstone and placement.</p>
+  </section>
+  <section>
+    <h2>Contact</h2>
+    <p>GitHub: <a href="https://github.com/VedantBhardwaj129">github.com/VedantBhardwaj129</a><br>
+    LinkedIn: <a href="https://www.linkedin.com/in/vedant-bhardwaj-a10591432">linkedin.com/in/vedant-bhardwaj-a10591432</a><br>
+    Email: <a href="mailto:vedantbhardwaj0129@gmail.com">vedantbhardwaj0129@gmail.com</a></p>
+  </section>
+</main>
+<footer>CSE103 Capstone — DeveloperPortfolio &middot; Vedant Bhardwaj &middot; B.Tech CSE (AI &amp; ML), Batch 2026–30</footer>
+</body>
+</html>

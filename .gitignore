@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+
+# Environment and secrets
+.env
+*.env
+
+# macOS
+.DS_Store
+
+# Backups created by backup.sh (kept out of the repo)
+DeveloperPortfolio_Backups/
