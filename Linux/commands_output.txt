@@ -1,0 +1,75 @@
+==============================================
+DeveloperPortfolio — Linux/commands_output.txt
+NOTE: These outputs were captured on the Linux VM used to run the
+commands for this capstone. The hardware specifications in
+system_profile.md describe the student's own laptop (MacBook Air,
+Apple M5 chip, 16 GB RAM, 1 TB SSD).
+==============================================
+
+### 1) ls -la ~
+total 40
+drwxrws--- 1 root   nogroup   594 Nov 30 14:21 .
+drwxr-xr-x 1 root   root       10 Nov 30 13:21 ..
+drwxrws--- 1 root   nogroup    94 Nov 29 06:05 .cache
+drwx--S--- 1 root   nogroup    54 Nov 29 06:04 .config
+drwxrwxrwt 1 root   nogroup   294 Nov 27 05:17 .hatch-db-change-signals
+drwxrws--- 1 root   nogroup    10 Nov 27 05:01 .local
+drwxr-sr-x 1 nobody nogroup    10 Nov 27 04:52 .pki
+drwx------ 1 root   nogroup    48 Nov 27 04:52 .ssh
+d--------- 2 nobody nogroup    40 Nov 30 13:21 .stagged-uploads
+-rw-rw---- 1 root   nogroup   886 Nov 27 04:52 AGENTS.md
+drwxrws--- 1 root   nogroup    28 Nov 29 06:07 Downloads
+-rw-rw---- 1 root   nogroup   113 Nov 27 04:52 HEARTBEAT.md
+-rw-rw---- 1 root   nogroup   276 Nov 27 04:52 IDENTITY.md
+-rw-rw---- 1 root   nogroup 11729 Nov 30 14:46 MEMORY.md
+-rw-rw---- 1 root   nogroup   496 Nov 27 04:52 PROACTIVE_PREFERENCES.md
+-rw-rw---- 1 root   nogroup   795 Nov 27 04:52 SOUL.md
+-rw-rw---- 1 root   nogroup   337 Nov 27 04:52 TOOLS.md
+-rw-rw---- 1 root   nogroup   330 Nov 27 04:52 USER.md
+drwxrws--- 1 root   nogroup 28644 Nov 30 14:46 agents
+drwxr-xr-x 6 nobody nogroup    94 Jan  1  1980 assets
+drwxrws--- 1 root   nogroup   246 Nov 29 10:00 config
+drwxrws--- 1 root   nogroup     8 Nov 29 06:17 cse101_lab
+drwxrws--- 1 root   nogroup    86 Nov 29 06:07 cse103_backups
+drwxrws--- 1 root   nogroup    16 Nov 29 06:09 cse103_lab
+drwxrws--- 1 root   nogroup    30 Nov 27 07:36 data
+drwxrws--- 1 root   nogroup    80 Nov 29 06:12 developer-portfolio
+drwxrws--- 1 root   nogroup   670 Nov 29 16:35 docs
+drwxrws--- 1 root   nogroup   122 Nov 30 10:34 dreams
+drwxrws--- 1 root   nogroup    82 Nov 27 04:52 hooks
+drwxrws--- 1 root   nogroup   152 Nov 30 05:52 memory
+-rw-rw---- 1 root   nogroup     0 Nov 27 04:52 runtime.lock
+drwxrws--- 1 root   nogroup    78 Nov 27 04:52 subscriptions
+drwxrws--- 1 root   nogroup   182 Nov 27 05:09 user
+drwxrws--- 1 root   nogroup   850 Nov 30 14:46 workspace
+
+### 2) ps aux | head -10
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.0  21076  4512 ?        Ss   13:21   0:00 /usr/lib/systemd/systemd
+root          17  0.0  0.0  34096  3500 ?        Ss   13:21   0:00 /usr/lib/systemd/systemd-journald
+root         706  2.3  4.4 1877012 363504 ?      Sl   13:21   1:57 /opt/hatch/bin/hatch daemon --runtime-cell-leader=2487
+root         771  0.0  0.0  32476  3904 ?        Sl   13:22   0:01 /opt/hatch/bin/hatch-execd --runtime-cell-leader=2487
+root        7319  0.0  0.0   4344  3564 ?        S    14:46   0:00 /bin/bash --norc --noprofile -c umask 0007; mkdir -p ~/workspace/developer-portfolio-capstone/{Linux,ShellScripts,API,Portfolio,Screenshots} cd ~/workspace/developer-portfolio-capstone git init -q git config user.name "Vedant Bhardwaj" git config user.email vedantbhardwaj0129@gmail.com git config --list | grep user # Q1: real command outputs { echo "==============================================" echo "DeveloperPortfolio ??? Linux/commands_output.txt" echo "NOTE: These outputs were captured on the Linux VM used to run the" echo "commands for this capstone. The hardware specifications in" echo "system_profile.md describe the student's own laptop (MacBook Air," echo "Apple M5 chip, 16 GB RAM, 1 TB SSD)." echo "==============================================" echo "" echo "### 1) ls -la ~" ls -la ~ echo "" echo "### 2) ps aux | head -10" ps aux | head -10 echo "" echo "### 3) df -h" df -h echo "" echo "### 4) free -h" free -h } > Linux/commands_output.txt wc -l Linux/commands_output.txt head -20 Linux/commands_output.txt
+root        7368  0.0  0.0   7916  4268 ?        R    14:46   0:00 ps aux
+root        7369  0.0  0.0   2728  1648 ?        S    14:46   0:00 head -10
+
+### 3) df -h
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         7.5G   77M  7.5G   1% /
+tmpfs           512M  4.0K  512M   1% /tmp
+tmpfs           4.0M     0  4.0M   0% /sys
+tmpfs           4.0M     0  4.0M   0% /dev
+tmpfs           794M     0  794M   0% /dev/shm
+tmpfs           1.6G   40K  1.6G   1% /run
+tmpfs           1.6G  9.4M  1.6G   1% /run/hatch/auth
+/dev/mapper/rv  150G  588M  149G   1% /run/hatch/resume
+tmpfs           5.0M     0  5.0M   0% /run/lock
+/dev/mapper/rv  150G  588M  149G   1% /home/hatch
+overlay         1.6G  9.4M  1.6G   1% /opt/hatch/connectors
+overlay         1.6G  9.4M  1.6G   1% /opt/hatch/bin
+tmpfs           2.0G     0  2.0G   0% /var/tmp
+
+### 4) free -h
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       7.3Gi       178Mi        67Mi       579Mi       449Mi
+Swap:          1.0Gi       345Mi       678Mi
