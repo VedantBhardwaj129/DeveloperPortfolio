@@ -1,0 +1,27 @@
+==============================================
+System Information Report
+Name: Vedant Bhardwaj
+Roll Number: 2601730117
+Date: Mon Nov 30 14:50:09 Asia 2026
+==============================================
+
+CPU Information:
+--------------
+CPU Model: AMD EPYC 9D25 126-Core Processor
+Number of Cores: 4
+
+Memory Information:
+-------------------
+                            total        used        free      shared  buff/cache   available
+Memory: Total = 7.7Gi, Used = 7.3Gi, Free = 158Mi
+
+Top 3 Processes by CPU Usage:
+-----------------------------
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         706  2.5  4.6 1883216 376088 ?      Sl   13:21   2:17 /opt/hatch/bin/hatch daemon --runtime-cell-leader=2487
+root         771  0.0  0.0  32476  3456 ?        Sl   13:22   0:02 /opt/hatch/bin/hatch-execd --runtime-cell-leader=2487
+root          17  0.0  0.0  34096  3664 ?        Ss   13:21   0:00 /usr/lib/systemd/systemd-journald
+
+==============================================
+Report generated successfully.
+==============================================
